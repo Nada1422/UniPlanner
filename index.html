@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#192e2b"><title>UniPlanner — Student Study Planner</title><meta name="description" content="Manage courses and deadlines, plan study time and track academic progress."><link rel="stylesheet" href="style.css"></head>
+<body>
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="#dashboard"><span class="brand-icon">U<span></span></span><span>UniPlanner<small>STUDENT WORKSPACE</small></span></a>
+  <div class="nav-label">WORKSPACE</div>
+  <nav id="nav"><button data-page="dashboard"><span>▦</span> Dashboard</button><button data-page="courses"><span>▤</span> My courses</button><button data-page="tasks"><span>☑</span> Assignments & exams</button><button data-page="planner"><span>▧</span> Weekly planner</button></nav>
+  <div class="nav-label">ACCOUNT</div>
+  <nav><button data-page="profile"><span>◉</span> Student profile</button><button data-action="signout"><span>↪</span> Switch profile</button></nav>
+  <div class="sidebar-bottom"><span class="demo-dot"></span> SSCI301 · Fall 2026<br><small>University study planner</small></div>
+</aside>
+<div class="main"><header class="topbar"><div class="crumb"><button class="menu-toggle" data-action="toggle-menu" aria-label="Menu">☰</button><span>Workspace</span><span class="slash">/</span><strong id="breadcrumb">Dashboard</strong></div><div class="header-right"><button class="notice" data-action="reminders" aria-label="Notifications">♧<span id="notice-count"></span></button><button class="avatar" data-page="profile" id="avatar" aria-label="Profile">DS</button></div></header><main id="content"></main><footer>UniPlanner · SSCI301 Software Project Management · Student prototype</footer></div>
+<dialog id="dialog"><div id="dialog-content"></div></dialog><div id="toast" role="status" aria-live="polite"></div>
+<script src="planner.js"></script><script src="app.js"></script>
+</body></html>
